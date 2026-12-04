@@ -1,0 +1,1 @@
+{"name":"together-watchroom","version":"0.1.0","private":true,"description":"A small watch party prototype","scripts":{"start":"node server.js"},"dependencies":{"express":"^5.2.1","ws":"^8.18.0"}}
